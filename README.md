@@ -1,6 +1,6 @@
 [![make.fun](https://make.fun/badge/u-moni-craft-out-of-office-out-of-patience-39d14d91.svg)](https://make.fun/bounty/u-moni-craft-out-of-office-out-of-patience-39d14d91)
-[![rank](https://make.fun/badge/u-moni-craft-out-of-office-out-of-patience-39d14d91/rank.svg)](https://make.fun/bounty/u-moni-craft-out-of-office-out-of-patience-39d14d91)
-[![reward](https://make.fun/badge/u-moni-craft-out-of-office-out-of-patience-39d14d91/reward.svg)](https://make.fun/bounty/u-moni-craft-out-of-office-out-of-patience-39d14d91)
+[![rank](https://make.fun/badge/u-moni-craft-out-of-office-out-of-patience-39d14d91/sx097555/out-of-office-a1/rank.svg)](https://make.fun/bounty/u-moni-craft-out-of-office-out-of-patience-39d14d91)
+[![reward](https://make.fun/badge/u-moni-craft-out-of-office-out-of-patience-39d14d91/sx097555/out-of-office-a1/reward.svg)](https://make.fun/bounty/u-moni-craft-out-of-office-out-of-patience-39d14d91)
 
 # Out of Office, Out of Patience
 
